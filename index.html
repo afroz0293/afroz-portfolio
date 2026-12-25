@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Afroz Pinjari — Computer Science Engineering Student</title>
+  <meta name="description" content="Portfolio of Afroz Pinjari, Computer Science Engineering student at Maratha Mandal Engineering College, Belagavi." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Ambient Background -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--2" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="site-header" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Afroz Pinjari Home">
+        <span class="brand-mark">AP</span>
+        <span class="brand-text">Portfolio</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle light or dark theme" title="Switch theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+        <button class="btn btn--sm btn--primary nav-resume-btn" type="button" data-open-resume>
+          Resume
+        </button>
+        <button class="icon-btn menu-toggle" id="menuToggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navLinks">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Open to learning &amp; software projects</span>
+          </div>
+
+          <p class="hero-greeting">Hello, I'm</p>
+          <h1 class="hero-name">Afroz <span class="gradient-text">Pinjari</span></h1>
+          <h2 class="hero-role">Computer Science Engineering Student</h2>
+
+          <p class="hero-bio">
+            Computer Science Engineering student at Maratha Mandal Engineering College.
+            I enjoy building clean, easy-to-use websites.
+          </p>
+
+          <p class="hero-location">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+            Belagavi, Karnataka
+          </p>
+
+          <div class="hero-actions">
+            <button class="btn btn--primary" type="button" data-open-resume>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <line x1="16" y1="13" x2="8" y2="13"></line>
+                <line x1="16" y1="17" x2="8" y2="17"></line>
+              </svg>
+              View resume
+            </button>
+            <button class="btn btn--outline" type="button" data-download-pdf>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              Download PDF
+            </button>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="portrait-frame">
+            <div class="portrait-ring" aria-hidden="true"></div>
+            <div class="portrait-card">
+              <img src="assets/afroz.jpg" alt="Portrait of Afroz Pinjari" width="413" height="531" />
+            </div>
+            <div class="floating-badge floating-badge--top">
+              <span class="badge-mono">B.E. CSE</span>
+              <span>3rd Year</span>
+            </div>
+            <div class="floating-badge floating-badge--bottom">
+              <span class="badge-accent">7.4</span>
+              <span>CGPA</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats Strip -->
+    <section class="stats-section" aria-label="Highlights">
+      <div class="container stats-grid">
+        <article class="stat-card reveal">
+          <span class="stat-value">7.4</span>
+          <span class="stat-label">CGPA</span>
+        </article>
+        <article class="stat-card reveal">
+          <span class="stat-value">01</span>
+          <span class="stat-label">Featured project</span>
+        </article>
+        <article class="stat-card reveal">
+          <span class="stat-value">02</span>
+          <span class="stat-label">Languages spoken</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- About / Career Objective Bento -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-kicker">01 / Overview</span>
+          <h2>About Me</h2>
+        </div>
+
+        <div class="bento-grid">
+          <article class="card card--wide reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
+              </svg>
+            </div>
+            <h3>Career Objective</h3>
+            <p class="card-text-lg">
+              Motivated Computer Science Engineering student looking for an opportunity
+              to apply my technical skills and grow with an organisation.
+            </p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+              </svg>
+            </div>
+            <h3>Experience</h3>
+            <p class="highlight-value">Fresher</p>
+            <p class="muted-text">Ready to contribute, learn fast, and build real-world software.</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path>
+              </svg>
+            </div>
+            <h3>Personal Skills</h3>
+            <ol class="numbered-list">
+              <li>Strong problem solving</li>
+              <li>Coding challenges</li>
+            </ol>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+              </svg>
+            </div>
+            <h3>Hobbies</h3>
+            <div class="tag-row">
+              <span class="tag">Reading books</span>
+              <span class="tag">Sports</span>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"></circle>
+                <line x1="2" y1="12" x2="22" y2="12"></line>
+                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+              </svg>
+            </div>
+            <h3>Languages</h3>
+            <div class="tag-row">
+              <span class="tag">English</span>
+              <span class="tag">Hindi</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Skills -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-kicker">02 / Toolkit</span>
+          <h2>Technical Skills</h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card reveal">
+            <span class="skill-badge">&lt;/&gt;</span>
+            <div>
+              <h3>HTML</h3>
+              <p>Semantic markup</p>
+            </div>
+          </div>
+          <div class="skill-card reveal">
+            <span class="skill-badge">#</span>
+            <div>
+              <h3>CSS</h3>
+              <p>Modern styling &amp; layout</p>
+            </div>
+          </div>
+          <div class="skill-card reveal">
+            <span class="skill-badge">JS</span>
+            <div>
+              <h3>JavaScript</h3>
+              <p>Interactive web logic</p>
+            </div>
+          </div>
+          <div class="skill-card reveal">
+            <span class="skill-badge">Rx</span>
+            <div>
+              <h3>React</h3>
+              <p>Component-based UI</p>
+            </div>
+          </div>
+          <div class="skill-card reveal">
+            <span class="skill-badge">N</span>
+            <div>
+              <h3>Node.js</h3>
+              <p>Server-side runtime</p>
+            </div>
+          </div>
+          <div class="skill-card reveal">
+            <span class="skill-badge">git</span>
+            <div>
+              <h3>Git</h3>
+              <p>Version control</p>
+            </div>
+          </div>
+          <div class="skill-card reveal">
+            <span class="skill-badge">UI</span>
+            <div>
+              <h3>Responsive design</h3>
+              <p>Mobile-first interfaces</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Timeline -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-kicker">03 / Academics</span>
+          <h2>Education</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-content card">
+              <div class="timeline-meta">
+                <span class="timeline-pill">3rd Year</span>
+                <span class="timeline-pill timeline-pill--accent">CGPA: 7.4</span>
+              </div>
+              <h3>B.E. in Computer Science</h3>
+              <p class="timeline-school">Maratha Mandal Engineering College</p>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-content card">
+              <div class="timeline-meta">
+                <span class="timeline-pill">2023</span>
+              </div>
+              <h3>PUC</h3>
+              <p class="timeline-school">Shaheen PUC College, Belagavi</p>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-content card">
+              <div class="timeline-meta">
+                <span class="timeline-pill">2021</span>
+              </div>
+              <h3>SSLC</h3>
+              <p class="timeline-school">Islamiya PU Comp, Belagavi</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-kicker">04 / Selected Work</span>
+          <h2>Projects</h2>
+        </div>
+
+        <article class="project-card card reveal">
+          <div class="project-preview" aria-hidden="true">
+            <div class="mockup-bar">
+              <span></span><span></span><span></span>
+              <div class="mockup-url">hotel-booking-platform</div>
+            </div>
+            <div class="mockup-body">
+              <div class="mockup-hero">
+                <div class="mockup-title"></div>
+                <div class="mockup-sub"></div>
+                <div class="mockup-search">
+                  <span></span><span></span><span class="mockup-btn"></span>
+                </div>
+              </div>
+              <div class="mockup-cards">
+                <div class="mockup-mini"></div>
+                <div class="mockup-mini"></div>
+                <div class="mockup-mini"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-info">
+            <span class="project-index">Project 01 • Featured</span>
+            <h3>Full stack hotel booking platform</h3>
+            <p>
+              End-to-end web application designed to help users browse stays and manage hotel
+              bookings through a clean, responsive interface.
+            </p>
+            <div class="tag-row">
+              <span class="tag tag--tech">HTML</span>
+              <span class="tag tag--tech">CSS</span>
+              <span class="tag tag--tech">JavaScript</span>
+              <span class="tag tag--tech">React</span>
+              <span class="tag tag--tech">Node.js</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div class="contact-left">
+            <span class="section-kicker">05 / Connect</span>
+            <h2>Let’s work together</h2>
+            <p class="contact-desc">
+              Open to learning opportunities and software projects.
+            </p>
+            <p class="tagline">Code. Learn. Build.</p>
+          </div>
+
+          <div class="contact-right">
+            <div class="contact-item">
+              <span class="contact-label">Email</span>
+              <div class="contact-value-row">
+                <a href="mailto:urwafatehmand06@gmail.com">urwafatehmand06@gmail.com</a>
+                <button class="copy-btn" type="button" data-copy="urwafatehmand06@gmail.com" aria-label="Copy email address">
+                  Copy
+                </button>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <span class="contact-label">Phone</span>
+              <a href="tel:+919916073095">+91 99160 73095</a>
+            </div>
+
+            <div class="contact-item">
+              <span class="contact-label">Location</span>
+              <span>Belagavi, Karnataka</span>
+            </div>
+
+            <div class="contact-item">
+              <span class="contact-label">Languages</span>
+              <span>English, Hindi</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> Afroz Pinjari. All rights reserved.</p>
+      <a href="#top" class="back-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Interactive Resume Modal -->
+  <div class="modal-backdrop" id="resumeModal" role="dialog" aria-modal="true" aria-labelledby="resumeTitle" hidden>
+    <div class="modal-shell">
+      <div class="modal-toolbar no-print">
+        <span class="modal-label">Resume Preview</span>
+        <div class="modal-toolbar-actions">
+          <button class="btn btn--sm btn--primary" type="button" data-download-pdf>
+            Download PDF
+          </button>
+          <button class="btn btn--sm btn--outline-dark" type="button" id="closeResume">
+            Close
+          </button>
+        </div>
+      </div>
+
+      <!-- Printable Resume Sheet -->
+      <div class="resume-sheet" id="resumeSheet">
+        <header class="resume-header">
+          <div>
+            <h1 id="resumeTitle">Afroz Pinjari</h1>
+            <p class="resume-subtitle">Computer Science Engineering Student</p>
+          </div>
+          <img class="resume-photo" src="assets/afroz.jpg" alt="Afroz Pinjari" />
+        </header>
+
+        <div class="resume-columns">
+          <aside class="resume-sidebar">
+            <section class="resume-block">
+              <h2>Contact</h2>
+              <div class="resume-kv">
+                <strong>Phone</strong>
+                <span>+91 9916073095</span>
+              </div>
+              <div class="resume-kv">
+                <strong>Email</strong>
+                <span>urwafatehmand06@gmail.com</span>
+              </div>
+              <div class="resume-kv">
+                <strong>Address</strong>
+                <span>Belagavi, India</span>
+              </div>
+            </section>
+
+            <section class="resume-block">
+              <h2>Technical skills</h2>
+              <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>React</li>
+                <li>Node.js</li>
+                <li>Git</li>
+                <li>Responsive design</li>
+              </ul>
+            </section>
+
+            <section class="resume-block">
+              <h2>Hobbies</h2>
+              <ul>
+                <li>Reading books</li>
+                <li>Sports</li>
+              </ul>
+            </section>
+
+            <section class="resume-block">
+              <h2>Languages</h2>
+              <ul>
+                <li>English</li>
+                <li>Hindi</li>
+              </ul>
+            </section>
+          </aside>
+
+          <div class="resume-main">
+            <section class="resume-block">
+              <h2>Career objective</h2>
+              <p>
+                Motivated Computer Science Engineering student looking for an opportunity
+                to apply my technical skills and grow with an organisation.
+              </p>
+            </section>
+
+            <section class="resume-block">
+              <h2>Education</h2>
+              <div class="resume-edu">
+                <strong>B.E. in Computer Science</strong>
+                <p>Maratha Mandal Engineering College | 3rd year | CGPA: 7.4</p>
+              </div>
+              <div class="resume-edu">
+                <strong>PUC</strong>
+                <p>Shaheen PUC College, Belagavi | 2023</p>
+              </div>
+              <div class="resume-edu">
+                <strong>SSLC</strong>
+                <p>Islamiya PU Comp, Belagavi | 2021</p>
+              </div>
+            </section>
+
+            <section class="resume-block">
+              <h2>Projects</h2>
+              <p><strong>Full stack hotel booking platform</strong></p>
+            </section>
+
+            <section class="resume-block">
+              <h2>Experience</h2>
+              <p><strong>Fresher</strong></p>
+            </section>
+
+            <section class="resume-block">
+              <h2>Personal skills</h2>
+              <ol>
+                <li>Strong problem solving</li>
+                <li>Coding challenges</li>
+              </ol>
+            </section>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
